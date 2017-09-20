@@ -1,1 +1,4 @@
-Welcome to the ms_mgg wiki!
+[Labnotebook]()
+* [Week1]()
+
+[Linuxtricks]()
