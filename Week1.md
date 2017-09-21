@@ -95,5 +95,7 @@ cut -f1-4 -d '_' TARA.headers | sort -u --parallel 32 -S20% > TARA_parsed.header
 * There may be issues with the Malaspina data headers from the ORF file... some headers are different from the metadata file (i.e. usually MP(\d){4} but ORF file has MP427.0)
 * In the TARA data, there are multiple samples with the same sample name. It appears that many samples were taken at the same site in the beginning of the expedition to test methods.
 
+* worked on data wrangling the [contextual data](https://github.com/mschecht/ms_mgg/blob/master/src/contextual_data/contextual_data.R#L1-L42)
+
 
 ## Outlook
