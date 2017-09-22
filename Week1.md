@@ -108,7 +108,9 @@ cut -f1-4 -d '_' TARA.headers | sort -u --parallel 32 -S20% > TARA_parsed.header
 - [X] Make a box plot for environmental parameters and explore the data
 
 ## Notes
-- 
+- [contextual_data_boxplots](https://github.com/mschecht/Unknown_unknowns/blob/master/src/contextual_data/contextual_data_boxplots.Rmd)
+- [sample_map](https://github.com/mschecht/Unknown_unknowns/blob/master/src/contextual_data/sample_map.Rmd)
+
 
 # Outlook
 - continue reading literature referenced in Chiara's wiki
