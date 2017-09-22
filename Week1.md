@@ -1,3 +1,6 @@
+### Table of Contents
+[20.9.2017](https://github.com/mschecht/Unknown_unknowns/wiki/Week1#2092017)
+
 ### 20.9.2017
 ## Objectives:
 * Catch up on relavant literature relating to clustering method used in this project
