@@ -99,3 +99,17 @@ cut -f1-4 -d '_' TARA.headers | sort -u --parallel 32 -S20% > TARA_parsed.header
 
 
 ## Outlook
+
+### 22.9.2017
+
+## Objectives
+- [X] Finish cleaning up the ORF headers and contextual data
+- [X] Map samples to world map with ggplot
+- [X] Make a box plot for environmental parameters and explore the data
+
+## Notes
+- 
+
+# Outlook
+- continue reading literature referenced in Chiara's wiki
+- Start to explore the protein clusters and see how they react to different environmental parameters
