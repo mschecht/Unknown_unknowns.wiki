@@ -1,5 +1,5 @@
 ### Table of Contents
-[20.9.2017](https://github.com/mschecht/Unknown_unknowns/wiki/Week1#2092017)
+## Week 1: [20.9.2017](https://github.com/mschecht/Unknown_unknowns/wiki/Week1#2092017) [21.9.2017](https://github.com/mschecht/Unknown_unknowns/wiki/Lab_notebook#2192017)[22.9.2017](https://github.com/mschecht/Unknown_unknowns/wiki/Lab_notebook#2292017)
 
 ### 20.9.2017
 ## Objectives:
