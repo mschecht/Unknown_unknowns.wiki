@@ -119,3 +119,41 @@ cut -f1-4 -d '_' TARA.headers | sort -u --parallel 32 -S20% > TARA_parsed.header
 # Outlook
 - continue reading literature referenced in Chiara's wiki
 - Start to explore the protein clusters and see how they react to different environmental parameters
+
+# 25.9.2017
+
+## Objectives
+- [x] 20 min of python academy
+- [] read:
+	- ~/Desktop/msc/lit/pfam.pdf
+## Notes
+- pfam.pdf:
+	- protein families are built on reference proteomes
+- NEW OFFICE! 
+- colored sample map based on salinity and temperature
+	- the low salinity areas tend to be near the costs due to possible fresh water input
+	- temperature corrolates with latitude
+- worked on folder structure for clustering data
+## Outlook
+- finish reading pfam.pdf
+- finish making graphic for file structure wiki
+- start working with Chiara on hmmer script
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
