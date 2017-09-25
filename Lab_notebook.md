@@ -1,6 +1,6 @@
 # Table of Contents
 ### Week 1: [20.9.2017](https://github.com/mschecht/Unknown_unknowns/wiki/Week1#2092017), [21.9.2017](https://github.com/mschecht/Unknown_unknowns/wiki/Lab_notebook#2192017), [22.9.2017](https://github.com/mschecht/Unknown_unknowns/wiki/Lab_notebook#2292017)
-### Week 2: [25.9.2017](), [26.9.2017](), [27.9.2017](), [28.9.2017](), [29.9.2017]()
+### Week 2: [25.9.2017](https://github.com/mschecht/Unknown_unknowns/wiki/Lab_notebook#objectives-3), [26.9.2017](), [27.9.2017](), [28.9.2017](), [29.9.2017]()
 --------------------------------------------------------------------------------------------------------------------------
 ### 20.9.2017
 ## Objectives:
@@ -120,8 +120,11 @@ cut -f1-4 -d '_' TARA.headers | sort -u --parallel 32 -S20% > TARA_parsed.header
 - continue reading literature referenced in Chiara's wiki
 - Start to explore the protein clusters and see how they react to different environmental parameters
 
+<<<<<<< HEAD
 # 25.9.2017
 
+=======
+>>>>>>> a86a1bb74118109316bac9ac5810e4353f0e1c7b
 ## Objectives
 - [x] 20 min of python academy
 - [] read:
@@ -138,22 +141,3 @@ cut -f1-4 -d '_' TARA.headers | sort -u --parallel 32 -S20% > TARA_parsed.header
 - finish reading pfam.pdf
 - finish making graphic for file structure wiki
 - start working with Chiara on hmmer script
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
