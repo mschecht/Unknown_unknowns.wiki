@@ -120,11 +120,8 @@ cut -f1-4 -d '_' TARA.headers | sort -u --parallel 32 -S20% > TARA_parsed.header
 - continue reading literature referenced in Chiara's wiki
 - Start to explore the protein clusters and see how they react to different environmental parameters
 
-<<<<<<< HEAD
 # 25.9.2017
 
-=======
->>>>>>> a86a1bb74118109316bac9ac5810e4353f0e1c7b
 ## Objectives
 - [x] 20 min of python academy
 - [] read:
@@ -141,3 +138,74 @@ cut -f1-4 -d '_' TARA.headers | sort -u --parallel 32 -S20% > TARA_parsed.header
 - finish reading pfam.pdf
 - finish making graphic for file structure wiki
 - start working with Chiara on hmmer script
+
+# 26.9.2017
+
+## Objectives
+- [] 20 min of python academy
+- [] read:
+	- ~/Desktop/msc/lit/pfam.pdf
+	- ~/Desktop/msc/lit/CulturingBacteria.pdf
+- [] finish graphic for file stucture and write notes about it on wiki
+- [] hmmer script with Chiara
+## Notes
+- script for removing rejected sequences from clusters
+```
+#!/bin/bash
+# remove rejected sequences from cluster files
+
+# print out each step of the script was it executes
+set -x
+set -e
+
+# set path variables 
+EU=/bioinf/projects/megx/UNKNOWNS/2017_09/cluster_categories/EU_clusters.tsv
+rejected=/bioinf/projects/megx/UNKNOWNS/2017_09/cluster_eval_stats/eval_results/msa_based_eval/rejected.tsv
+
+# cut out field 2 (sequence headers) from the rejected sequences file 
+cut -f2 $rejected > temp1
+
+# inverse file grep rejected sequences against environmental unknown clusters
+grep -v -f temp1 $EU > /scratch/mschecht/Environmental_unknowns_norejects.tsv
+
+rm temp1
+```
+
+- another version of the script using join
+```
+#!/bin/bash
+
+# rejected2.sh
+# script using join to remove the rejected sequenced from environmental unknown clusters
+
+# print out each step of the script was it executes
+set -x
+set -e
+
+# set path variables
+EU=/bioinf/projects/megx/UNKNOWNS/2017_09/cluster_categories/EU_clusters.tsv
+GU=/bioinf/projects/megx/UNKNOWNS/2017_09/cluster_categories/GU_clusters.tsv
+Knowns=/bioinf/projects/megx/UNKNOWNS/2017_09/cluster_categories/K_clusters.tsv
+Discarded=/bioinf/project/megx/UNKNOWNS/2017_09/cluster_categories/Discarded_clusters.tsv
+rejected=/bioinf/projects/megx/UNKNOWNS/2017_09/cluster_eval_stats/eval_results/msa_based_eval/rejected.tsv
+
+# join
+#	-1 2: file 1 field 2
+# 	-2 4: file 2 field 4
+#	<(sort -k2,2 $rejected): process subsitution, sort field 2!
+#	<(sort -k4,4 $EU): process substitution, sort field 4!
+join -1 2 -2 4 -v2 <(sort -k2,2 $rejected) <(sort -k4,4 $EU) > EU_clusters_no_rejects.tsv
+
+# genomic unknowns only has 3 columns (cluster#, representative, sequence header)
+join -1 2 -2 4 -v2 <(sort -k2,2 $rejected) <(sort -k3,3 $GU) > GU_clusters_no_rejects.tsv
+
+join -1 2 -2 4 -v2 <(sort -k2,2 $rejected) <(sort -k4,4 $Knowns) > K_clusters_no_rejects.tsv
+
+join -1 2 -2 4 -v2 <(sort -k2,2 $rejected) <(sort -k4,4 $Discarded) > Discarded_clusters_no_rejects.tsv
+```
+
+## Outlook
+- write more in the file structure wiki
+- continue working on the hmmer script with Chiara, need to test the script on a larger number of FASTA files, 
+	- hmmcalibrate -> either -Eml or -O ... check this
+- work on lab rotation poster!!!

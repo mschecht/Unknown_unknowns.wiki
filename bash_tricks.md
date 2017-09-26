@@ -1,4 +1,4 @@
-### 21.9.2017
+# 21.9.2017
 * miller plugin for bash 
 
 ```
@@ -20,4 +20,11 @@ sed -e 's/thingtocut/\t/' | cut -fx
 
 * LC=all learn about this... it makes characters on your keyboard smaller bites of informationso that job run faster... 
 
+# 26.9.2017 
+* [process subsitution](http://tldp.org/LDP/abs/html/process-sub.html) allows for mulitple process to be inputed in another command, here is an example:
 
+```
+# before variable X and Y are joined, they are sorted by certain columns
+# within each <() a process can take place before it is fed into another function
+join -1 2 -2 4 -v2 <(sort -k2,2 $X) <(sort -k3,3 $Y)
+```
