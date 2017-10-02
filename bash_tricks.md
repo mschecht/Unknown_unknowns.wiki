@@ -28,3 +28,29 @@ sed -e 's/thingtocut/\t/' | cut -fx
 # within each <() a process can take place before it is fed into another function
 join -1 2 -2 4 -v2 <(sort -k2,2 $X) <(sort -k3,3 $Y)
 ```
+
+# 28.9.2017
+
+- [parallel examples](https://www.msi.umn.edu/support/faq/how-can-i-use-gnu-parallel-run-lot-commands-parallel)
+
+# 29.9.2017
+
+- good explanation for [rsync](https://www.linux.com/learn/get-know-rsync)
+	- you can copy files and directories to and from remotes servers from a local 
+```
+ rsync -avze ssh user@remote.server:/path/to/directory/or/file/ /new/place/
+ # -a: copy files recursively and maintain grou adn user ownershio
+ # -v: print whats going on
+ # -h: human readable
+ # -z: compress the data sent
+ # -e: us ssh
+```
+
+ rsync -avze ssh mschecht@bigmem-1:/scratch/mschecht/clusters_no_rejects/GU_clusters_no_rejects.ts
+
+ # 2.10.2017
+ 
+ ## Objectives
+ - monitor hmmbuild/emit 
+ ## Notes
+ ## Outlook

@@ -209,3 +209,27 @@ join -1 2 -2 4 -v2 <(sort -k2,2 $rejected) <(sort -k4,4 $Discarded) > Discarded_
 - continue working on the hmmer script with Chiara, need to test the script on a larger number of FASTA files, 
 	- hmmcalibrate -> either -Eml or -O ... check this
 - work on lab rotation poster!!!
+
+# 27.9.2017
+
+## Objectives
+- [x] 25 min of python academy
+- [] finish lab rotation posters
+- [] send nexus email
+- [] write more for file structure wiki
+- [x] read:
+	- ~/Desktop/msc/lit/pfam.pdf
+	- ~/Desktop/msc/lit/CulturingBacteria.pdf
+- [] finish graphic for file stucture and write notes about it on wiki
+- [x] hmmer script with Chiara
+## Notes
+- pfam.pdf:
+	- protein families are built on reference proteomes
+	- related pfam entries are are grouped into sets called "clans"
+	- for each pfam, a representative subset of the entire multiple sequence alignment is made which (seed alignment) which is then use to generate a HMM profile
+- CulturingBacteria.pdf:
+	- culturing has been highly biased to a few phylogenetic groups
+	- ≥50% of ORFs from annotated genomes have no functional annotation
+	- ≥80% of ORFS cannot be assigned to a metabolic pathway
+- 
+## Outlook
