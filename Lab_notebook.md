@@ -233,3 +233,86 @@ join -1 2 -2 4 -v2 <(sort -k2,2 $rejected) <(sort -k4,4 $Discarded) > Discarded_
 	- ≥80% of ORFS cannot be assigned to a metabolic pathway
 - 
 ## Outlook
+
+# 28.9.2017
+## Objectives
+- [] finish lab rotation posters
+- [x] send nexus email
+- [x] write more for file structure wiki
+- [] finish graphic for file stucture and write notes about it on wiki
+
+## Notes
+- short description of masters thesis: Ecological implications of the metagenomic functional unknown fraction in the marine environmentt 
+
+## Outlook
+
+#29.9.2017
+
+## Objectives
+- [x] finish lab rotation posters
+- [] finish graphic for file stucture and write notes about it on wiki
+## Notes
+
+## Outlook
+
+# 2.10.2017
+
+## Objectives
+ - [x] monitor hmmbuild/emit
+ - [x] regain access to bigmem and UV2000
+ - [] test the hmm profiles on random set of sequences, see how well they return the clusters
+ - [] create a sequence similarity network between all KNOWN, GU and EU
+ - [] explore singletons
+ - [] explore distribution of EU and GU in different sites
+## Notes
+
+mschecht@bigmem-2:/scratch/mschecht/hmm_check.sh
+```
+ cp <(find EU/ -name 'test_output') hmm_EU_all/
+
+ # this worked but not retrieving all of the files for some reason
+```
+
+## Outlook
+
+# 3.10.17
+
+## Objectives
+- [] test the hmm profiles on random set of sequences, see how well they return the clusters
+	- create mix dataset with 1M random clusters from all categories
+	- test 10k hmm profiles with hmmsearch on the dataset
+ - [] create a sequence similarity network between all KNOWN, GU and EU
+ - [] explore singletons
+ - [] explore distribution of EU and GU in different sites
+## Notes
+## Outlook
+
+# 4.10.17
+
+## Objectives
+- [] test the hmm profiles on random set of sequences, see how well they return the clusters
+	- create mix dataset with 1M random clusters from all categories
+	- test 10k hmm profiles with hmmsearch on the dataset
+ - [] create a sequence similarity network between all KNOWN, GU and EU
+ - [] explore singletons
+ - [x] explore distribution of EU and GU in different sites
+## Notes
+## Outlook
+
+# 5.10.17
+
+## Objectives
+- [] test the hmm profiles on random set of sequences, see how well they return the clusters
+	- create mix dataset with 1M random clusters from all categories
+	- test 10k hmm profiles with hmmsearch on the dataset
+ - [] create a sequence similarity network between all KNOWN, GU and EU
+ - [] explore singletons
+ - [] read:
+ 	- [] /Users/mattschechter/Desktop/msc/lit/sinha2017.pdf
+## Notes
+- meet with Antonio next week to discuss timeline for masters thesis
+- continued working on hmm profile test
+- Internal seminar: habitat group mol ecol of hydrothermal vents
+## Outlook
+- look into how hmmsearch, can one use a file with multiple concatenated hmm profiles?
+- figure out how to proportionalize data in R

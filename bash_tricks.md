@@ -1,3 +1,5 @@
+# Tricks I learned for BASH scripting during my masters thesis
+
 # 21.9.2017
 * miller plugin for bash 
 
@@ -48,9 +50,18 @@ join -1 2 -2 4 -v2 <(sort -k2,2 $X) <(sort -k3,3 $Y)
 
  rsync -avze ssh mschecht@bigmem-1:/scratch/mschecht/clusters_no_rejects/GU_clusters_no_rejects.ts
 
- # 2.10.2017
- 
- ## Objectives
- - monitor hmmbuild/emit 
- ## Notes
- ## Outlook
+# 2.10.16
+
+-randomly suffle a file then pick the first 100 lines:
+
+```
+sort -R input | head -n 100 > output
+```
+
+```
+shuf -n N input > output
+```
+
+
+
+
