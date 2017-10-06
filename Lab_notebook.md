@@ -316,3 +316,19 @@ mschecht@bigmem-2:/scratch/mschecht/hmm_check.sh
 ## Outlook
 - look into how hmmsearch, can one use a file with multiple concatenated hmm profiles?
 - figure out how to proportionalize data in R
+
+# 6.10.17
+
+## Objectives
+- [] test the hmm profiles on random set of sequences, see how well they return the clusters
+	- create mix dataset with 1M random clusters from all categories
+	- test 10k hmm profiles with hmmsearch on the dataset
+ - [] create a sequence similarity network between all KNOWN, GU and EU
+ - [] read:
+ 	- [] /Users/mattschechter/Desktop/msc/lit/sinha2017.pdf
+ - [] explore abundances of EU
+## Notes
+- always start off with whole cluster file then parse within R, this will reduce the number of files and keep things organized
+-
+## Outlook
+- explore the genomic unknowns on all the genomes that chiara downloaded from ncbi and removed the redundants, then see the distribution of the clusters for each genera
