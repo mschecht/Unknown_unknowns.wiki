@@ -1,7 +1,7 @@
 # Table of Contents
 ### Week 1: [20.9.2017](https://github.com/mschecht/Unknown_unknowns/wiki/Week1#2092017), [21.9.2017](https://github.com/mschecht/Unknown_unknowns/wiki/Lab_notebook#2192017), [22.9.2017](https://github.com/mschecht/Unknown_unknowns/wiki/Lab_notebook#2292017)
 ### Week 2: [25.9.2017](https://github.com/mschecht/Unknown_unknowns/wiki/Lab_notebook#objectives-3), [26.9.2017](https://github.com/mschecht/Unknown_unknowns/wiki/Lab_notebook#2692017), [27.9.2017](https://github.com/mschecht/Unknown_unknowns/wiki/Lab_notebook#2792017), [28.9.2017](https://github.com/mschecht/Unknown_unknowns/wiki/Lab_notebook#2892017https://github.com/mschecht/Unknown_unknowns/wiki/Lab_notebook#2102017), [29.9.2017]()
-### Week 3:[2.10.2017](https://github.com/mschecht/Unknown_unknowns/wiki/Lab_notebook#31017)[3.10.2017](https://github.com/mschecht/Unknown_unknowns/wiki/Lab_notebook#41017)[4.10.2017]()[5.10.2017](https://github.com/mschecht/Unknown_unknowns/wiki/Lab_notebook#51017)[6.10.2017](https://github.com/mschecht/Unknown_unknowns/wiki/Lab_notebook#61017)
+### Week 3:[2.10.2017](https://github.com/mschecht/Unknown_unknowns/wiki/Lab_notebook#31017), [3.10.2017](https://github.com/mschecht/Unknown_unknowns/wiki/Lab_notebook#41017), [4.10.2017](https://github.com/mschecht/Unknown_unknowns/wiki/Lab_notebook#41017), [5.10.2017](https://github.com/mschecht/Unknown_unknowns/wiki/Lab_notebook#51017), [6.10.2017](https://github.com/mschecht/Unknown_unknowns/wiki/Lab_notebook#61017)
 --------------------------------------------------------------------------------------------------------------------------
 ### 20.9.2017
 ## Objectives:
