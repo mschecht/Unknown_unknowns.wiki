@@ -2,6 +2,7 @@
 ### Week 1: [20.9.2017](https://github.com/mschecht/Unknown_unknowns/wiki/Week1#2092017), [21.9.2017](https://github.com/mschecht/Unknown_unknowns/wiki/Lab_notebook#2192017), [22.9.2017](https://github.com/mschecht/Unknown_unknowns/wiki/Lab_notebook#2292017)
 ### Week 2: [25.9.2017](https://github.com/mschecht/Unknown_unknowns/wiki/Lab_notebook#objectives-3), [26.9.2017](https://github.com/mschecht/Unknown_unknowns/wiki/Lab_notebook#2692017), [27.9.2017](https://github.com/mschecht/Unknown_unknowns/wiki/Lab_notebook#2792017), [28.9.2017](https://github.com/mschecht/Unknown_unknowns/wiki/Lab_notebook#2892017https://github.com/mschecht/Unknown_unknowns/wiki/Lab_notebook#2102017), [29.9.2017]()
 ### Week 3: [2.10.2017](https://github.com/mschecht/Unknown_unknowns/wiki/Lab_notebook#2102017), [3.10.2017](https://github.com/mschecht/Unknown_unknowns/wiki/Lab_notebook#31017), [4.10.2017](https://github.com/mschecht/Unknown_unknowns/wiki/Lab_notebook#41017), [5.10.2017](https://github.com/mschecht/Unknown_unknowns/wiki/Lab_notebook#51017), [6.10.2017](https://github.com/mschecht/Unknown_unknowns/wiki/Lab_notebook#61017)
+### Week 4: [9.10.2017](), [10.10.2017](), [11.10.2017](), [12.10.2017](), [13.10.2017]()
 --------------------------------------------------------------------------------------------------------------------------
 ### 20.9.2017
 ## Objectives:
@@ -327,9 +328,33 @@ mschecht@bigmem-2:/scratch/mschecht/hmm_check.sh
  - [] create a sequence similarity network between all KNOWN, GU and EU
  - [] read:
  	- [] /Users/mattschechter/Desktop/msc/lit/sinha2017.pdf
- - [] explore abundances of EU
+ - [x] explore abundances of EU
 ## Notes
 - always start off with whole cluster file then parse within R, this will reduce the number of files and keep things organized
 -
 ## Outlook
 - explore the genomic unknowns on all the genomes that chiara downloaded from ncbi and removed the redundants, then see the distribution of the clusters for each genera
+
+# 9/10/2017
+
+## Objectives
+- [] test the hmm profiles on random set of sequences, see how well they return the clusters
+	- create mix dataset with 1M random clusters from all categories
+	- test 10k hmm profiles with hmmsearch on the dataset
+- [] create a sequence similarity network between all KNOWN, GU and EU
+- [] read:
+ 	- [X] /Users/mattschechter/Desktop/msc/lit/sinha2017.pdf
+ 	- [] /Users/mattschechter/Desktop/msc/lit/Venter2006.pdf
+ 	- [] /Users/mattschechter/Desktop/msc/lit/Pesant2015.pdf
+## Notes
+- sinha2017.pdf: 
+	- reproducibility of human microbiome studies requires meta-analysis of reproducible data
+	- DNA extraction , amplification protocols, and bioinformatics can result in variation similar to that of the biological differences themselves
+	- It is hard to set a single protocol due to variation of resources and biological questions
+- made random set of 1M ORFS
+- made random set of 10,000 EU hmm profiles
+	- hmm test is running on bigmem-1
+- EUPC sample abundances mapping is done
+
+## Outlook
+-attempting to run NMDS on the EUPC fraction... issues with TARA data temperateure
