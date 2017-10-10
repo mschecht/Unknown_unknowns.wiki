@@ -351,10 +351,41 @@ mschecht@bigmem-2:/scratch/mschecht/hmm_check.sh
 	- reproducibility of human microbiome studies requires meta-analysis of reproducible data
 	- DNA extraction , amplification protocols, and bioinformatics can result in variation similar to that of the biological differences themselves
 	- It is hard to set a single protocol due to variation of resources and biological questions
-- made random set of 1M ORFS
+- made random set of 1M ORFSq
 - made random set of 10,000 EU hmm profiles
 	- hmm test is running on bigmem-1
 - EUPC sample abundances mapping is done
 
 ## Outlook
 -attempting to run NMDS on the EUPC fraction... issues with TARA data temperateure
+
+# 10.10.2017
+
+## Objectives
+- [] read:
+ 	- [] /Users/mattschechter/Desktop/msc/lit/Venter2006.pdf
+ 	- [] /Users/mattschechter/Desktop/msc/lit/Pesant2015.pdf
+- [] test the hmm profiles on random set of sequences, see how well they return the clusters
+- [] cluster Environmental Unknown Protein Clusters (EUPC) based on environmental parameters (NMDS with temperature). 
+## Notes
+
+```
+/scratch/mschecht/hmm_eval/GUPC_hmm_clstr_eval_results$ /bioinf/software/hmmer/hmmer-3.1b2/bin/hmmsearch -o hmm_results_o --domtblout hmm_hit_table --cpu 16 hmm.file sequence.file
+```
+
+hmmer search of GUs on random ORF file
+```
+/bioinf/software/hmmer/hmmer-3.1b2/bin/hmmsearch -o hmm_results_o --domtblout hmm_hit_table --cpu 16 GU_hmm_10k_random.file ../TARA_OSD_GOS_malaspina_random_1M.fasta
+```
+
+
+parse output of hmmsearch test on EUPC
+```
+../hmmsearch_output_parser.sh hmm_hit_table 1e-5 0.4
+```
+
+## Outlook 
+- make abundance chart with raw counts
+- move all data into SQLite
+- write script to filter hmm results for lower e-value and highest coverage
+- make presentation for Friday to summarize current results
