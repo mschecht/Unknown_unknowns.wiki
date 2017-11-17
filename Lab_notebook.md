@@ -365,7 +365,8 @@ mschecht@bigmem-2:/scratch/mschecht/hmm_check.sh
 - [] read:
  	- [] /Users/mattschechter/Desktop/msc/lit/Venter2006.pdf
  	- [] /Users/mattschechter/Desktop/msc/lit/Pesant2015.pdf
-- [] test the hmm profiles on random set of sequences, see how well they return the clusters
+- [x] test the hmm profiles on random set of sequences
+- [] see how well they return the clusters
 - [] cluster Environmental Unknown Protein Clusters (EUPC) based on environmental parameters (NMDS with temperature). 
 ## Notes
 
@@ -389,3 +390,113 @@ parse output of hmmsearch test on EUPC
 - move all data into SQLite
 - write script to filter hmm results for lower e-value and highest coverage
 - make presentation for Friday to summarize current results
+
+# 11.10.2017
+
+## Objectives
+- [] read:
+ 	- [] /Users/mattschechter/Desktop/msc/lit/Venter2006.pdf
+ 	- [] /Users/mattschechter/Desktop/msc/lit/Pesant2015.pdf
+- [] write script to filter hmm results for lowest e-value and highest coverage 
+    - [] Examine results on hmm profile test for EUPC clusters
+- [x] Move all data into SQLite format
+- make presentation for Friday to summarize current results
+
+## Notes
+- longitude and latitude in OSD have start and stop, which one should we use for coordinates?
+- GOS -> sample MOVE858 has the same metadata except for # of reads, what should we do?
+- OSD has no units for O2
+- TARA and malaspina do not have dates
+- 
+## Outlook
+
+# 13.10.2017
+
+## Objectives
+- [] read:
+ 	- [] ~/Desktop/msc/lit/Venter2006.pdf
+ 	- [] ~/Desktop/msc/lit/Pesant2015.pdf
+ 	- [] ~/Desktop/msc/lit/Jeanbille2016.pdf
+- [] write script to filter hmm results for lowest e-value and highest coverage 
+    - [] Examine results on hmm profile test for EUPC clusters
+- [] move new clusters from discarded to GU
+## Notes
+## Outlook
+
+# 18.10.2017
+
+## Objectives
+- [] write script to filter hmm results for lowest e-value and highest coverage 
+    - [] Examine results on hmm profile test for EUPC clusters
+- [X] move new clusters from discarded to GU
+- [X] finish cleaning contextual data and move it into SQL
+## Notes
+## Outlook
+
+# 20.10.2017
+
+## Objectives
+- [] write script to filter hmm results for lowest e-value and highest coverage 
+    - [] Examine results on hmm profile test for EUPC clusters
+## Notes
+## Outlook
+
+# 14.11.2017
+
+## Objectives
+- meet with Antonio to discuss presentation, HMM eval test, and choosing generalist vs specialists, ask about ocean provinces, 
+- finish hmm-eval pipeline
+## Notes
+```
+wc -l all_no_rej.tsv
+105697560 all_no_rej.tsv
+
+grep -c 'eupc' all_no_rej.tsv
+5751200
+
+grep -c '^>' refined_ORFs.fa
+99946360
+
+# 5,751,200 more fasta headers in the all_no_rej.tsv than are extracted in the refined_ORFs.fa 
+```
+
+Try to shuf the all_no_rej.tsv before running filterbyname.sh
+
+Add longhurst to contextual data:
+[Longhurst](https://en.wikipedia.org/wiki/Longhurst_code) -> ocean provinces
+
+Add filter size to contextual data
+
+[x] index the EU and GU hmms -> running and working -> let Antonio know
+
+[x] added ffindex step to hmm_build
+
+
+## Outlook
+
+# 15.11.2017
+
+## Objectives
+- finish hmm-eval pipeline
+- classify coordinates by ocean provinces
+- add clusters_no_rejects to SQL
+
+## Notes
+- 
+
+## Outlook
+
+
+# 16.11.2017
+
+## Objectives
+[] finish hmm-eval pipeline
+[] classify coordinates by ocean provinces
+[] add cluster_no_rejects to SQL
+[] make [upset plot](https://github.com/hms-dbmi/UpSetR) of spread of EUPCs across various projects
+## Notes
+- use this path to start rstudio bigmem (solves issues with plottings)
+`LD_LIBRARY_PATH=~/.linuxbrew/Cellar/libpng/1.6.32/lib:~/.linuxbrew/Cellar/zlib/1.2.11/lib rstudio` 
+
+## Outlook
+
